@@ -11,7 +11,8 @@
           "api": "https://gh-proxy.com/https://raw.githubusercontent.com/acsfreerun/local-use-TV/main/js/CYC.js",
           "searchable": 1,
           "quickSearch": 1,
-          "changeable": 1
+          "changeable": 1,
+          "ext":  "CYC"
         },
         {
             "key": "NBA录播",
@@ -20,7 +21,8 @@
             "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/my-IPTV-source-txt/refs/heads/main/NBA%E5%BD%95%E6%92%AD.js",
             "searchable": 1,
             "quickSearch": 1,
-            "changeable": 1
+            "changeable": 1,
+            "ext":  "NBA"
         },
         {
             "key": "红果短剧",
@@ -29,7 +31,9 @@
             "api": "https://v4.gh-proxy.org/https://raw.githubusercontent.com/acsfreerun/my-IPTV-source-txt/refs/heads/main/%E7%BA%A2%E6%9E%9C.py",
             "searchable": 1,
             "quickSearch": 1,
-            "changeable": 1
+            "changeable": 1,
+            "ext":  "HG"
+            
         },
 
                   {
