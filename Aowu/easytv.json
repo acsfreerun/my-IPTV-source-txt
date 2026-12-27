@@ -10,7 +10,7 @@
           "type": 3,
           "api": "./js/CYC.js",
           "searchable": 1,
-          "quickSearch": 1,
+          "quickSearch": 0,
           "changeable": 1,
           "ext":  ""
         },
@@ -20,7 +20,7 @@
             "type": 3,
             "api": "./js/NBA录播.js",
             "searchable": 1,
-            "quickSearch": 1,
+            "quickSearch": 0,
             "changeable": 1,
             "ext":  ""
         },
@@ -30,7 +30,7 @@
             "type": 3,
             "api": "./py/红果.py",
             "searchable": 1,
-            "quickSearch": 1,
+            "quickSearch": 0,
             "changeable": 1,
             "ext":  ""
             

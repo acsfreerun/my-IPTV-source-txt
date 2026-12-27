@@ -4,7 +4,7 @@
 
 - easytv.json 是本地直连配置，引用 aowu-real-spider.jar，并将全部 88 个 API 名称映射到解密包中的直接类名。
 - 新增的次元城、NBA 录播、红果短剧分别引用 ./js/CYC.js、./js/NBA录播.js、./py/红果.py，脚本已随 Aowu 文件夹提供。
-- 这三个站点的 ext 默认留空。次元城把普通字符串 ext 当作登录令牌，填写 CYC 会影响鉴权。NBA 的可选参数为 JSON 对象，红果使用脚本默认配置。
+- 这三个站点的 ext 默认留空。次元城把普通字符串 ext 当作登录令牌，填写 CYC 会影响鉴权。NBA 的可选参数为 JSON 对象，红果使用脚本默认配置。它们保留站内关键词搜索，同时关闭快速全站聚合，避免外部壳并发调用脚本时互相影响。
 - aowu-real-spider.jar 是带 classes.dex、Android native 资源和清单的本地载荷。
 - easytv-wrapper.json 保留 Amns 包装器形式，引用 aowu-spider.jar。该包装器会按原有逻辑动态加载内层插件。
 - 嗷呜解密.json 是收到的原始配置副本。
