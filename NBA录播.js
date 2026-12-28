@@ -14,7 +14,7 @@ var PAGE_SIZE = 20;
 var MAX_PAGE = 999;
 
 // 微博登录 Cookie（也可用 ext.cookie 覆盖），只有它才能换到 1080P 签名地址
-var WEIBO_COOKIE = 'SUB=_2AkMdn5p2f8NxqwFRmvwVymPgbIR0yQjEieKrw2utJRMxHRl-yT9xqmAgtRB6Nh-0mXGIyUKm-3oqVpHpZBRDWV2mcSKz';
+var WEIBO_COOKIE = 'SUB=_2AkMcbUC3f8NxqwFRkP4UzWvkbopzzAvEieKqMbFsJRMxHRl-yT9yqmoatRB6N-1uWLnMxgG8NdEoaRGwOKQ55urW7eQg';
 
 // 非球队关键词在主列表里回看多少页（每页 20 条）
 var SEARCH_SCAN_PAGES = 6;
